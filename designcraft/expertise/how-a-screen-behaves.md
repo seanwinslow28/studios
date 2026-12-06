@@ -6,7 +6,7 @@ This brief is about everything a screen does besides look good on a perfect day:
 
 A mock-up shows the best moment: tidy sample names, every number the right length, a fast network. A real screen spends much of its life elsewhere. A master draws each of these:
 
-- **First use.** The person has made nothing yet. This is the feature's first impression, so design it first. Say what will appear here, why it is worth having, and give one clear way to start. Hide the tabs, filters and search box that have nothing to act on yet.
+- **First use.** The person has made nothing yet. This is the feature's first impression, so design it first. Say what will appear here, why it is worth having, and give one clear way to start. Hide the tabs, filters and search box that have nothing to act on yet. For an app, let people try it before asking them to sign up: a first screen offering only "Create account" and "Sign in" turns many away. Teach the one or two things that are truly new up front, and the rest the first time each is needed. Ask for a permission at the moment it's needed, not all at once.
 - **Empty for other reasons.** No search results needs a way out: change the words, clear the filters. "You can't see this" needs a reason and a way to get access.
 - **Loading.** Something is on its way; more below.
 - **Partial.** One panel failed while the rest worked. Let the failed part say so in its own place and keep the rest working. A whole page blanked because one box failed is a design fault.
@@ -29,6 +29,9 @@ Signifiers go wrong in a few familiar ways:
 - **Hidden in hover.** A phone has no hover. Anything that only shows itself when a pointer rests on it is invisible to touch.
 - **Ambiguous targets.** A card that looks like one object, where only its small button works, frustrates people tapping the middle. Make the whole card the target, or make the button clearly separate.
 - **A label doing the work.** If a control needs a sentence to explain it, the control is placed or shaped wrongly. Put it next to what it changes, and arrange it to mirror what it changes.
+- **Words that make people think.** A label in the company's own terms, or a pair of buttons whose meaning flips with the situation, like Cancel beside Undo. Name each action by what it does ("Keep booking", "Cancel booking"), in the words people already have in their heads.
+
+When something truly can't explain itself, put the answer right where the question comes up, trying these in order: a better label, a short line beneath it, a small tip. Never send people off to a help page; nobody reads instructions until they're already stuck.
 
 ## Feedback for every action, and how fast
 
@@ -57,6 +60,7 @@ A form is a conversation in which the person does most of the talking, so it sho
 - **A label belongs to its field.** If the gap below a field is the same as the gap above it, people type into the wrong box. More space between groups than within them.
 - **Ask one thing at a time when the questions are hard.** GOV.UK's visa checker asks three questions on three pages and keeps every past answer visible with a "Change" link.
 - **Accept what people mean.** A postcode with or without a space, a card number with dashes, a name with an apostrophe or an accent. Strip the stray characters; don't reject the person.
+- **Say the rules before they type.** A password's rules shown up front, each ticked off as it's met, beats a rejection after the fact; add a way to show the password. This is the kind of live checking people want as they go, like a character count.
 - **Check when they're done, not while they type.** Shouting "invalid" halfway through an email address is rude, and hard on slow typists. GOV.UK waits until the person presses Continue. Live checking earns its place only where people want to know as they go, like a character count.
 - **Error messages say how to fix it.** Put the message next to the field and in a short summary at the top, worded the same way, using the question's own words. "Enter how many hours you work a week", never "This field is required". Never clear what they typed. Never "oops", "sorry", "you forgot" or "invalid".
 - **Don't use an error for a no.** Being ineligible, or not allowed, is not a mistake the person made. It gets its own page that explains and says what to do next.
@@ -76,7 +80,7 @@ So the craft is:
 
 People arrive knowing how screens work: the logo goes home, underlined text is a link, Back takes you back. Every convention kept is something nobody has to learn. Within one product the rule holds harder: things that look the same must behave the same.
 
-Breaking one is worth it when the new way is plainly better, findable, and the old way still works. Things 3's plus button is the shelf's best case: tap it for a new to-do, or drag it to the exact spot the to-do belongs. Nothing was taken away. The bad break is done to look different: a menu behind a mystery gesture, with nothing in its old place.
+Breaking one is worth it when the new way is plainly better, findable, and the old way still works. If you're not sure it's better, it isn't. Consistency serves clarity, not the other way round: a small inconsistency that makes something much clearer is worth it, though each one is something more to learn. Things 3's plus button is the shelf's best case: tap it for a new to-do, or drag it to the exact spot the to-do belongs. Nothing was taken away. The bad break is done to look different: a menu behind a mystery gesture, with nothing in its old place.
 
 ## How it goes wrong
 
@@ -98,10 +102,14 @@ Breaking one is worth it when the new way is plainly better, findable, and the o
 - A red "Delete" button as loud as the page's main action.
 - Something only discoverable by hovering, on a screen meant for phones.
 - A layout that breaks on a long name or a big number.
+- An app whose first screen asks for an account before showing what it does.
+- Two buttons whose meaning depends on the situation, like Cancel beside Undo.
+- A paragraph of instructions where a better label would do.
 
 ## More details
 
-- **Not yet drawn on:** *The Design of Everyday Things* by Don Norman (being captured in another session) and *Don't Make Me Think* by Steve Krug (out November 30). Both matter here, especially for signifiers and conventions; revisit this brief when their notes exist. The words "affordance" and "signifier" are used in their common sense, in the studio's own words.
+- **Book, in the studio's own words:** *Don't Make Me Think*, 4th edition ("rev 4"), by Steve Krug, private notes in `designcraft/library/books/dont-make-me-think/`: self-evident and self-explanatory screens, answers placed where the question comes up, password rules shown up front, labels named for their result, conventions and when to break them, clarity over consistency, and first use and onboarding for apps. Added December 6, 2026.
+- **Not yet drawn on:** *The Design of Everyday Things* by Don Norman. Its private notes exist in `designcraft/library/books/design-of-everyday-things/` and matter here most, for signifiers, feedback and error; a later pass should add it. The words "affordance" and "signifier" are used in their common sense, in the studio's own words.
 - **Book, in the studio's own words:** *Refactoring UI* by Adam Wathan and Steve Schoger, private notes in `designcraft/library/books/refactoring-ui/`: the video lesson on a complex form (labels near their own fields, input width as a hint, ranked buttons, a quiet cancel link), the video lesson on a dashboard (subtle buttons where links stop looking clickable, the whole card as the target), the finishing-touches chapter (empty states as first impressions, hiding idle filters), and the hierarchy chapter (destructive actions stay quiet until the confirming step).
 - **Read today, November 17, 2026:**
   - Nielsen Norman Group, "10 Usability Heuristics for User Interface Design", Jakob Nielsen, 1994, last reviewed January 30, 2024 (visibility of status, user control and undo, consistency, error prevention, recognising and recovering from errors): https://www.nngroup.com/articles/ten-usability-heuristics/

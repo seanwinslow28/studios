@@ -40,6 +40,8 @@ Designing the phone version first, at roughly 400 pixels wide, forces the hard c
 
 Accessibility means the design works for people who see poorly or not at all, who can't use a mouse, who need bigger text, or who get dizzy from motion. Done well, it looks like nothing special. Done late, it looks bolted on.
 
+**Clear first, then compliant.** Whatever confuses most people confuses someone using a screen reader or a magnifier more, and they have a harder time recovering. Bringing a muddled page up to the standard doesn't make it usable. Making it clear for everyone does most of the work; the standard finishes it.
+
 **Contrast.** Body text needs at least 4.5 to 1 against its background, large text and controls at least 3 to 1. Designcraft's house pages hold all text to 4.5 to 1. The craft is meeting it without going grey and dull. Coloured status labels that fail as white on bright colour pass as dark text on a pale tint of the same colour. Text on a coloured panel gains contrast by shifting its hue towards a brighter neighbour, cyan from blue, rather than fading to grey. Check night colours separately; they are added last and checked least.
 
 **Never colour alone.** Red and green look alike to many people. A rising number gets an arrow as well as a green tint. A chart with several lines does better with light and dark shades of one colour than with several colours. GOV.UK's error messages start with a hidden word, "Error:", so a screen reader announces what red only shows.
@@ -68,6 +70,8 @@ Designcraft's three automatic checks, and what they missed in testing, are writt
 - **Whether it holds at 200 percent text**, at a tablet width, and with the phone turned sideways.
 - **Whether colour is carrying meaning alone,** and whether text over a picture or a gradient can be read. The checks leave these to a person.
 
+The surest way to catch these is to watch someone use it. Ask them to say what they see and what they think they can do, then to try a real task, thinking aloud, while you stay quiet. Three people find more than a team can fix in a month. A colleague who didn't make it, trying it cold for ten minutes, is the cheapest version. Ask what something is, never what they think of it: people who struggled will still say they liked it.
+
 ## How it goes wrong
 
 - **The desk layout, squeezed.** Fix: decide what the phone is for, and design that.
@@ -93,7 +97,8 @@ Designcraft's three automatic checks, and what they missed in testing, are writt
 
 ## More details
 
-- **Not yet drawn on:** *The Design of Everyday Things* by Don Norman (being captured in another session) and *Don't Make Me Think* by Steve Krug (out November 30). Revisit this brief when their notes exist.
+- **Book, in the studio's own words:** *Don't Make Me Think*, 4th edition ("rev 4"), by Steve Krug, private notes in `designcraft/library/books/dont-make-me-think/`: accessibility as usability for people who interact differently, fixing what confuses everyone before applying the standard, and the chapters on cheap testing with three people (asking what something is, not what they think of it). Added December 6, 2026.
+- **Not yet drawn on:** *The Design of Everyday Things* by Don Norman. Its private notes exist in `designcraft/library/books/design-of-everyday-things/`; revisit this brief with it.
 - **Book, in the studio's own words:** *Refactoring UI* by Adam Wathan and Steve Schoger, private notes in `designcraft/library/books/refactoring-ui/`: the dashboard video lesson (condense rather than stack, a cue when a table scrolls sideways), the complex-form video lesson (back to one column on a phone), the layout chapter (start at about 400 pixels, big things shrink faster, width by need, fixed sidebars, max-width over column spans), the colour chapter (dark text on a pale tint, hue rotation, never colour alone, shades of one hue for charts) and the hierarchy chapter (headings styled for their role, a title only screen readers hear).
 - **Read today, November 17, 2026:**
   - WCAG 2.2 quick reference, W3C: 1.4.3 Contrast Minimum (4.5 and 3 to 1), 1.4.11 Non-text Contrast (3 to 1), 1.4.1 Use of Color, 1.4.4 Resize Text (200%), 1.4.10 Reflow (320 CSS pixels), 1.4.12 Text Spacing, 1.3.1 Info and Relationships, 1.3.4 Orientation, 2.1.1 Keyboard, 2.1.2 No Keyboard Trap, 2.2.2 Pause, Stop, Hide (5 seconds), 2.3.1 Three Flashes, 2.3.3 Animation from Interactions, 2.4.4 Link Purpose, 2.4.7 Focus Visible, 2.4.11 Focus Not Obscured, 2.4.13 Focus Appearance (2 pixels, 3 to 1, level AAA), 2.5.5 Target Size Enhanced (44 by 44, AAA), 2.5.7 Dragging Movements, 2.5.8 Target Size Minimum (24 by 24, AA), 4.1.3 Status Messages: https://www.w3.org/WAI/WCAG22/quickref/

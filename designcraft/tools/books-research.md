@@ -39,6 +39,13 @@ All four, the same day.
 - **Don't Make Me Think:** ordered ahead. The file arrives on November 30.
 - **The Design of Everyday Things:** in Sean's Google Play library, not in the books folder. How to reach it is below.
 
+## Don't Make Me Think arrived, December 6, 2026
+
+- **The file:** in the books folder, as an EPUB, stamped with Sean's name. It is the fourth edition ("rev 4"), copyright 2027, 198 pages in 16 chapters, with every picture described by the publisher.
+- **The notes:** private, in `designcraft/library/books/dont-make-me-think/`, in the same shape as the other books: a front page, one file per chapter, a glossary, patterns and a cheatsheet. Every one of the 130 pictures was looked at, and every quote was checked against the book.
+- **How it differs from the third edition:** it drops the chapters on navigation and phones and the one on goodwill. It adds a history of the field, a chapter on numbers and watching people together, one on tricks that work against users and on access for everyone, and one on AI. The testing method from Krug's other book is folded in.
+- **Where it's drawn on:** the briefs on layout, on how a screen behaves, and on every screen and everyone.
+
 ## Reaching the Google Play book
 
 Checked in Sean's own Chrome on November 17, 2026.
