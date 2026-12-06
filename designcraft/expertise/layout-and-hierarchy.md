@@ -47,6 +47,8 @@ The check is the squint test. Blur your eyes, or the screenshot. Can you still n
 
 **Pick spacing from a short list.** A spacing scale is a few set values whose steps grow as they get bigger: small steps at the small end, where a few pixels show, and big steps at the large end, where they don't. With a scale, choosing becomes comparing a guess with its neighbours. GOV.UK's runs in steps of five; Linear's rows are 28 pixels tall with 2-pixel gaps. Whether the base unit is four or eight matters less than having the list.
 
+**Controls sit by what they change.** When several controls drive several things, put each control on its thing, or beside it, or in the same arrangement as the things it moves. A row of switches in a different order from the panels they change makes people guess, and past two pairs the guessing becomes trying each one in turn. Group controls by what they act on, and keep controls for unrelated things out of the group, even when they look alike.
+
 **Separate with space before boxes.** Try space first, then a slight change of background, then a soft shadow. Use a border last. Borders round everything make a page busy, and a box inside a box is almost always wrong.
 
 ## Width, grids and alignment
@@ -97,6 +99,7 @@ Sean loves scroll effects and reveals: "Scrolling is a great way to tell the sto
 - A sidebar or field stretched because the screen was wide.
 - A strong colour spent on chrome while the data sits in grey.
 - Two buttons of equal weight when one action matters more.
+- A control far from the thing it changes, or a set of controls in a different order from what they change.
 - Boxes inside boxes, borders on everything.
 - The same layout three sections in a row.
 - A phone layout that is the desktop squeezed.
@@ -108,7 +111,7 @@ Sean loves scroll effects and reveals: "Scrolling is a great way to tell the sto
 
 - **Books, in the studio's own words:** *Refactoring UI* by Adam Wathan and Steve Schoger (hierarchy, spacing, layout, the finishing chapter and the three video lessons on a content page, a form and a dashboard); *Thinking with Type* by Ellen Lupton, 3rd edition (hierarchy, spacing and grouping, balance and alignment, grids). Private notes on both live in each studio's git-ignored library. Neither is quoted here.
 - **Book, in the studio's own words:** *Don't Make Me Think*, 4th edition ("rev 4"), by Steve Krug, private notes in `designcraft/library/books/dont-make-me-think/`: how people really use a screen (moving fast, taking the first reasonable option), the chapter on designing for people in a hurry (conventions, visual hierarchy, noise, text built for scanning, no stock pictures), and the chapter on first impressions (a line no one else could use, what a newcomer needs to see). Added December 6, 2026.
-- **Not yet drawn on:** *The Design of Everyday Things*. Its private notes exist in `designcraft/library/books/design-of-everyday-things/`; a later pass should add it.
+- **Book, in the studio's own words:** *The Design of Everyday Things* by Don Norman, revised and expanded edition, private notes in `designcraft/library/books/design-of-everyday-things/`: chapters 1, 3 and 4 (mapping: the control on its thing, beside it, or laid out the same way; grouping related controls and moving unrelated ones away; why switch banks go wrong past two). Not quoted here.
 - **Skills, craft only:** the impeccable skill's layout reference, its craft floor and its three visitor modes (operate, read, persuade); the frontend-taste skill's layout and tells references, whose counts come from its own panel study of 114 high-scoring and 54 low-scoring sites; the high-end-visual-design and minimalist-ui skills; the house style at `SWCB/docs/pages/DESIGN.md`. Procedures and bans were left behind, except where a ban is named as a disagreement.
 - **Shelf entries used** (every figure above comes from these): `research/linear-app.md`, `research/things-3.md`, `research/govuk-check-uk-visa.md`, `research/lando-norris.md`, `research/shopify-editions-renaissance.md`, `research/segerman-portfolio.md` (Sean's words on scrolling), `research/ciechanowski-mechanical-watch.md`, `research/scout-motors.md`, `research/poor-charlies-almanack.md`.
 - **Related pages:** `expertise/type.md`; `tools/spectacle-threejs-gsap-lenis.md` for scroll-driven motion and the line with Motioncraft; `motioncraft/expertise/design-and-look.md` for value before colour in film.
