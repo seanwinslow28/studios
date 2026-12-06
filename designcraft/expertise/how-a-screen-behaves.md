@@ -19,7 +19,7 @@ The shelf's Family wallet is the model for moving between states. It keeps peopl
 
 ## Signifiers: telling people what they can do
 
-What an object lets you do is its affordance. The visible cue that tells you so is a signifier. On a screen nothing can be felt, so almost everything rests on signifiers.
+What an object lets you do is its affordance. The visible cue that tells you so is a signifier. On a screen nothing can be felt, so almost everything rests on signifiers. When people miss a feature, the action was almost always possible; what failed was the cue. A note added to explain a control is a tell that the control failed to say it: try reshaping it before adding words.
 
 Good signifiers are quietly physical. GOV.UK's green button has a darker strip under it, darkens when the pointer is over it, and drops two pixels when pressed: it says "button" in three ways without a word. Duolingo's buttons have a deeper edge like the side of a real key, and the edge vanishes when pressed. Even the width of a text box is a signifier: a short box asks for a short answer, which is why stretching every field to full width throws away a free hint.
 
@@ -33,6 +33,8 @@ Signifiers go wrong in a few familiar ways:
 
 When something truly can't explain itself, put the answer right where the question comes up, trying these in order: a better label, a short line beneath it, a small tip. Never send people off to a help page; nobody reads instructions until they're already stuck.
 
+That is mapping: how plainly a control shows what it moves. Best is the control on the thing, then beside it, then in the same arrangement. Where nothing is natural, like which way content moves on a scroll, follow the platform so it is learned once.
+
 ## Feedback for every action, and how fast
 
 Every press, tap and keystroke deserves an answer, and its speed decides whether the screen feels like a tool in the hand. Usability research gives three marks:
@@ -41,14 +43,16 @@ Every press, tap and keystroke deserves an answer, and its speed decides whether
 - **About one second.** Under this, people notice the wait but keep their train of thought. Past it, show that work is happening.
 - **About ten seconds.** Past this, attention wanders. Show real progress, and give a way to stop.
 
+A stuck person either can't tell what to do (fix the signifiers and mapping) or can't tell what happened (fix the feedback). Someone pressing the same button harder and faster is the second kind.
+
 From those marks comes the craft of waiting:
 
 - **No spinner for a short wait.** A spinner that flashes up for a fraction of a second reads as a flicker. Under about a second, just show the result.
 - **Show the shape of what is coming.** Grey blocks in the shape of the content (often called a skeleton) tell people what will arrive and where.
-- **Show real progress for long waits.** A bar that moves, or a running count of items done. A spinner is the last resort, because it says only "something, eventually".
+- **Show real progress for long waits.** A bar that moves, or a running count of items done. A spinner is the last resort, because it says only "something, eventually". Give the longer guess, so the real wait beats the promise.
 - **Show the result before the server agrees, where it is safe.** Mark the task done at once, and undo it with a clear note if the save fails. This optimistic update is why the best tools feel faster than their networks.
 - **Guard against the double press.** A button that stays live while its action runs gets pressed twice. Show that it is busy and ignore the second press. Family's web panel ignores taps for just over a third of a second while it changes shape.
-- **Match the weight of the feedback to the news.** Status sits quietly near what it describes. A warning about losing work interrupts. Apple's guidance makes the same split.
+- **Match the weight of the feedback to the news.** Status sits quietly near what it describes. A warning about losing work interrupts. Apple's guidance makes the same split. Rank the warnings too: when everything alerts, people switch alerts off and miss the one that mattered.
 
 Feedback has to reach everyone: colour plus words or an icon for someone who can't tell red from green, sound plus vibration for someone looking away.
 
@@ -59,15 +63,24 @@ A form is a conversation in which the person does most of the talking, so it sho
 - **Labels stay visible, above the field.** Grey hint text inside the box is not a label: it vanishes once someone types, some screen readers skip it, and its grey usually fails contrast. Designcraft's own checks passed such a field, so a person has to catch it.
 - **A label belongs to its field.** If the gap below a field is the same as the gap above it, people type into the wrong box. More space between groups than within them.
 - **Ask one thing at a time when the questions are hard.** GOV.UK's visa checker asks three questions on three pages and keeps every past answer visible with a "Change" link.
-- **Accept what people mean.** A postcode with or without a space, a card number with dashes, a name with an apostrophe or an accent. Strip the stray characters; don't reject the person.
+- **Accept what people mean.** A postcode with or without a space, a card number with dashes, a name with an apostrophe or an accent, a date typed as "4/3", "March 4" or "tomorrow". Strip the stray characters; don't reject the person. Where a date's order is unclear, show back what was understood.
 - **Say the rules before they type.** A password's rules shown up front, each ticked off as it's met, beats a rejection after the fact; add a way to show the password. This is the kind of live checking people want as they go, like a character count.
 - **Check when they're done, not while they type.** Shouting "invalid" halfway through an email address is rude, and hard on slow typists. GOV.UK waits until the person presses Continue. Live checking earns its place only where people want to know as they go, like a character count.
-- **Error messages say how to fix it.** Put the message next to the field and in a short summary at the top, worded the same way, using the question's own words. "Enter how many hours you work a week", never "This field is required". Never clear what they typed. Never "oops", "sorry", "you forgot" or "invalid".
+- **Error messages say how to fix it.** Put the message next to the field and in a short summary at the top, worded the same way, using the question's own words. "Enter how many hours you work a week", never "This field is required". Never clear what they typed. Never "oops", "sorry", "you forgot" or "invalid". Assume most of the answer was right, let them fix the rest in place, and never send them back to the start.
 - **Don't use an error for a no.** Being ineligible, or not allowed, is not a mistake the person made. It gets its own page that explains and says what to do next.
+
+## Errors are a design signal
+
+When many people make the same error, the design made it. "User error" is where a review stopped, not an answer. Errors come in two kinds, with different fixes:
+
+- **A slip:** the right intention, the wrong action: the error experts make, on the tasks they know best. Two flows that begin alike let habit carry someone down the wrong one: make them differ from the first step. Look-alike controls side by side get swapped: make them look and sit apart. A control whose meaning changes with a hidden mode catches everyone: drop the mode, or make it impossible to miss.
+- **A mistake:** the wrong goal, because the screen gave a false picture. The fix is a truer picture of the real state.
+
+Where an error would cost a lot, block it at the moment rather than warn: a Quit box that offers Save inside it. A block that nags gets worked round, so keep it light.
 
 ## Undo over confirm
 
-A box that asks "Are you sure?" feels safe and isn't. Asked often, it trains people to press Yes without reading, so it fails at the one moment it was for. Better to just do the thing and offer an easy undo. Apple's guidance warns only when a loss is both unexpected and permanent: the Finder doesn't ask when you throw a file away, because that is what you meant, and the bin gives it back.
+A box that asks "Are you sure?" feels safe and isn't. It can catch a slip, but never a mistake: someone who misunderstood presses Yes with confidence. Asked often, it trains people to press Yes without reading, so it fails at the one moment it was for. Better to just do the thing and offer an easy undo. Apple's guidance warns only when a loss is both unexpected and permanent: the Finder doesn't ask when you throw a file away, because that is what you meant, and the bin gives it back.
 
 So the craft is:
 
@@ -78,7 +91,7 @@ So the craft is:
 
 ## Conventions, and when to break one
 
-People arrive knowing how screens work: the logo goes home, underlined text is a link, Back takes you back. Every convention kept is something nobody has to learn. Within one product the rule holds harder: things that look the same must behave the same.
+People arrive knowing how screens work: the logo goes home, underlined text is a link, Back takes you back. Every convention kept is something nobody has to learn. Within one product the rule holds harder: things that look the same must behave the same. A convention's worth is that everyone has already learned it, not that it is the most logical way.
 
 Breaking one is worth it when the new way is plainly better, findable, and the old way still works. If you're not sure it's better, it isn't. Consistency serves clarity, not the other way round: a small inconsistency that makes something much clearer is worth it, though each one is something more to learn. Things 3's plus button is the shelf's best case: tap it for a new to-do, or drag it to the exact spot the to-do belongs. Nothing was taken away. The bad break is done to look different: a menu behind a mystery gesture, with nothing in its old place.
 
@@ -105,11 +118,13 @@ Breaking one is worth it when the new way is plainly better, findable, and the o
 - An app whose first screen asks for an account before showing what it does.
 - Two buttons whose meaning depends on the situation, like Cancel beside Undo.
 - A paragraph of instructions where a better label would do.
+- Two look-alike controls side by side, or a mode the screen doesn't show.
+- A review of a problem that ends at "user error".
 
 ## More details
 
 - **Book, in the studio's own words:** *Don't Make Me Think*, 4th edition ("rev 4"), by Steve Krug, private notes in `designcraft/library/books/dont-make-me-think/`: self-evident and self-explanatory screens, answers placed where the question comes up, password rules shown up front, labels named for their result, conventions and when to break them, clarity over consistency, and first use and onboarding for apps. Added December 6, 2026.
-- **Not yet drawn on:** *The Design of Everyday Things* by Don Norman. Its private notes exist in `designcraft/library/books/design-of-everyday-things/` and matter here most, for signifiers, feedback and error; a later pass should add it. The words "affordance" and "signifier" are used in their common sense, in the studio's own words.
+- **Book, in the studio's own words:** *The Design of Everyday Things* by Don Norman, revised and expanded edition, private notes in `designcraft/library/books/design-of-everyday-things/`: chapters 1 and 2 (the cue rather than the action, a sign as proof the form failed, ranked alerts, the two ways of being stuck, honest progress, errors as help, forgiving dates), chapters 3 and 4 (the order of good mappings, a mapping with no natural answer learned once, blocking a costly error at the moment, a convention changed only for a big gain) and chapter 5 (slips and mistakes, flows that differ from the first step, visible modes, confirmations that catch slips but not mistakes). The words "affordance" and "signifier" are used in Norman's sense, in the studio's own words.
 - **Book, in the studio's own words:** *Refactoring UI* by Adam Wathan and Steve Schoger, private notes in `designcraft/library/books/refactoring-ui/`: the video lesson on a complex form (labels near their own fields, input width as a hint, ranked buttons, a quiet cancel link), the video lesson on a dashboard (subtle buttons where links stop looking clickable, the whole card as the target), the finishing-touches chapter (empty states as first impressions, hiding idle filters), and the hierarchy chapter (destructive actions stay quiet until the confirming step).
 - **Read today, November 17, 2026:**
   - Nielsen Norman Group, "10 Usability Heuristics for User Interface Design", Jakob Nielsen, 1994, last reviewed January 30, 2024 (visibility of status, user control and undo, consistency, error prevention, recognising and recovering from errors): https://www.nngroup.com/articles/ten-usability-heuristics/
