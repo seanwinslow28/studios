@@ -96,7 +96,7 @@ So for a page built on reveals, all three checks pass a page they have not seen.
 
 ## What a pass proves, and what it doesn't
 
-A clean run proves the page loads without script errors, fits a phone's width, avoids the habits Impeccable knows, and breaks none of the rules axe can test. It does not prove the page is easy to read, easy to use, or beautiful. It does not prove a keyboard user or a screen-reader user can get through it, or that motion is calm enough for someone who asked their device for less. Hidden content, content below an unscrolled reveal and anything drawn on a 3D canvas are not checked at all. Say "the three checks found nothing", never "it passed accessibility".
+A clean run proves the page loads without script errors, fits a phone's width, avoids the habits Impeccable knows, and breaks none of the rules axe can test. It does not prove the page is easy to read, easy to use, or beautiful. It does not prove a keyboard user or a screen-reader user can get through it, or that motion is calm enough for someone who asked their device for less. Hidden content, content below an unscrolled reveal and anything drawn on a 3D canvas are not checked at all. Say "the three checks found nothing", never "it passed accessibility". Only a person using it shows whether it's easy to use: see "What only a person catches" in `expertise/every-screen-and-everyone.md`.
 
 ## Where they go wrong
 

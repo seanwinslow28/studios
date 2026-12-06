@@ -30,7 +30,7 @@ Each brief closes with "What a strong designer would notice": a short list of th
 ## More details
 
 - The files, in the same order: `layout-and-hierarchy.md`, `type.md`, `colour.md`, `design-systems-and-brands.md`, `how-a-screen-behaves.md`, `every-screen-and-everyone.md`, `motion-in-an-interface.md`, `presentations.md`.
-- Book notes stay in `designcraft/library/`, which git ignores. Its `books/` folder has the notes on Refactoring UI and Presentation Zen; Thinking with Type is read from Motioncraft's library. Its `reading/` folder has the notes on the free colour reading.
-- The Design of Everyday Things and Don't Make Me Think are not drawn on yet: the first is still being captured, and the second is out November 30. The briefs on behaviour, every screen, and layout are the ones to revisit when their notes exist.
+- Book notes stay in `designcraft/library/`, which git ignores. Its `books/` folder has the notes on Refactoring UI, Presentation Zen, The Design of Everyday Things and Don't Make Me Think; Thinking with Type is read from Motioncraft's library. Its `reading/` folder has the notes on the free colour reading.
+- Don't Make Me Think (4th edition) arrived and was drawn on December 6, 2026, in the briefs on layout, on how a screen behaves, and on every screen and everyone. The Design of Everyday Things has notes but is not drawn on yet; those same three briefs are the ones to revisit with it.
 - The briefs run about 2,000 to 2,400 words with their "More details", over the 1,500 suggested above. None was split, because each area reads as one piece.
 - Written November 17, 2026, from the shelf in `designcraft/research/`, the private book notes, free reading named in each brief, and the craft worth keeping from the design skills on the Mac and the house style.

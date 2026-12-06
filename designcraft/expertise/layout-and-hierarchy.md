@@ -14,6 +14,15 @@ Then ask what the visitor came to do, because it pulls the layout three ways:
 - **To read and understand.** A calm column at a comfortable width, with clear wayfinding. The look owns the frame around the column, not the column.
 - **To be persuaded, or to have an experience.** The look may own the whole composition, as long as the page still works: the offer is clear, the action is visible, and the text can be read.
 
+## Built for a glance
+
+A screen gets a glance, not a read. People look for the words that match what they came for, take the first thing that looks close enough, and press Back if it was wrong. They slow down only when they're stuck, when the words carry real consequences, or when the task needs care. So a layout is judged by what someone in a hurry picks up:
+
+- **The right target is the first plausible one.** If two links could both be it, people take the first they see. Rename or move one.
+- **The headings and the few bold words tell the story on their own.** Write more headings than feels natural, keep paragraphs short, and turn a list hidden in a sentence into bullets. Bold only the key words; bold everywhere is bold nowhere.
+- **Every element is noise until it earns its place.** Start from that, and cut what isn't helping. Clutter usually means nobody owned the decision.
+- **The familiar arrangement wins unless the new one is plainly better.** People spend most of their time on other sites and expect yours to work the same way. If you're not sure the new idea beats the convention, it doesn't.
+
 ## Hierarchy: what the eye reads first
 
 Hierarchy is the order of importance the eye sees. Five things set it: size, weight, colour and contrast, space, and position. A sixth is breaking a pattern once: the one item that differs in colour, weight or size gets looked at first. That trick works once per screen; used three times, the breaks cancel out.
@@ -66,6 +75,7 @@ Sean loves scroll effects and reveals: "Scrolling is a great way to tell the sto
 - **Keep the skeleton, change the surface.** Shopify's Renaissance edition keeps nearly the same chapters and the same card in every edition, then dresses everything the eye lands on as a museum. That is how a brand gets turned on its head without getting lost.
 - **Let the reader's hand set the pace, and hold the rest still.** On Segerman's site the wheel moves one column and the three columns never change places. The Mechanical Watch article puts a plain sentence of setup before each model and lets the reader move it.
 - **Keep the ask in one place.** Scout Motors runs a 20-screen film, and Reserve never leaves the top bar, in the one orange kept for things you can press.
+- **A newcomer gets it in seconds.** The first seconds decide what people think the thing is, and a wrong first guess sends them further wrong. The logo, a short line that no competitor could use, and a sentence on what's on offer do most of the work. Anyone who already knows the product can't judge this; it takes someone who doesn't.
 - **Say what it is, and offer the action, on the first screen.** Break the system once, after it is set, so the rule shows. End on a designed scene, not a block of link columns.
 - **Design the phone as its own page.** Lando's four-column grids become two. Segerman's one-screen layout becomes an ordinary scrolling page.
 
@@ -76,6 +86,7 @@ Sean loves scroll effects and reveals: "Scrolling is a great way to tell the sto
 - **Filling the width.** Paragraphs across the whole screen, fields stretched to match the menu bar. Give content its own width; use columns for the leftover space.
 - **Centred everything.** A centred stack of heading, paragraph and two buttons, screen after screen. Anchor to the left and centre one moment.
 - **A strong first screen, then stock blocks.** Three icon cards, an accordion, a footer of links. The idea has to reach the last screen.
+- **Stock pictures in the hero.** Smiling strangers, or an AI picture that looks like stock, read as fake and say nothing. Show the real thing, or use type.
 - **A device copied without a job.** The frontend-taste skill and the impeccable skill ban tiny labels above headings and numbered sections ("01, 02, 03"). The taste skill's own study found numbered sections more often on top sites than on weak ones, though tiny labels were commoner on the weak ones. The house style uses small capital labels, and Poor Charlie's Almanack uses huge numbers as its menu, because there the numbers are the chapters. The test is whether the device carries information.
 
 ## What a strong designer would notice
@@ -90,11 +101,14 @@ Sean loves scroll effects and reveals: "Scrolling is a great way to tell the sto
 - The same layout three sections in a row.
 - A phone layout that is the desktop squeezed.
 - The ask moving about, or vanishing, on a long page.
+- A home page where someone new can't say in a few seconds what the site is.
+- A paragraph nobody will scan: no headings, no bold, no break.
 
 ## More details
 
 - **Books, in the studio's own words:** *Refactoring UI* by Adam Wathan and Steve Schoger (hierarchy, spacing, layout, the finishing chapter and the three video lessons on a content page, a form and a dashboard); *Thinking with Type* by Ellen Lupton, 3rd edition (hierarchy, spacing and grouping, balance and alignment, grids). Private notes on both live in each studio's git-ignored library. Neither is quoted here.
-- **Not yet drawn on:** *The Design of Everyday Things* (being captured in another session) and *Don't Make Me Think* (out November 30). A later pass should add them.
+- **Book, in the studio's own words:** *Don't Make Me Think*, 4th edition ("rev 4"), by Steve Krug, private notes in `designcraft/library/books/dont-make-me-think/`: how people really use a screen (moving fast, taking the first reasonable option), the chapter on designing for people in a hurry (conventions, visual hierarchy, noise, text built for scanning, no stock pictures), and the chapter on first impressions (a line no one else could use, what a newcomer needs to see). Added December 6, 2026.
+- **Not yet drawn on:** *The Design of Everyday Things*. Its private notes exist in `designcraft/library/books/design-of-everyday-things/`; a later pass should add it.
 - **Skills, craft only:** the impeccable skill's layout reference, its craft floor and its three visitor modes (operate, read, persuade); the frontend-taste skill's layout and tells references, whose counts come from its own panel study of 114 high-scoring and 54 low-scoring sites; the high-end-visual-design and minimalist-ui skills; the house style at `SWCB/docs/pages/DESIGN.md`. Procedures and bans were left behind, except where a ban is named as a disagreement.
 - **Shelf entries used** (every figure above comes from these): `research/linear-app.md`, `research/things-3.md`, `research/govuk-check-uk-visa.md`, `research/lando-norris.md`, `research/shopify-editions-renaissance.md`, `research/segerman-portfolio.md` (Sean's words on scrolling), `research/ciechanowski-mechanical-watch.md`, `research/scout-motors.md`, `research/poor-charlies-almanack.md`.
 - **Related pages:** `expertise/type.md`; `tools/spectacle-threejs-gsap-lenis.md` for scroll-driven motion and the line with Motioncraft; `motioncraft/expertise/design-and-look.md` for value before colour in film.
