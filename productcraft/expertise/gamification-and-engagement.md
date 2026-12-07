@@ -2,6 +2,8 @@
 
 Read this when a job proposes points, badges, streaks, levels, leaderboards, progress bars, rewards or "make it feel like a game." That could be a tool people use every day for work, like sales reps, freelancers or agents. Or it could be a consumer journey people go through once in years, like selling a home. The same mechanic can help in one and hurt in the other. The master's first question isn't "which mechanic?" It's "what should this person get better at, or get done, and how will they know they're getting there?"
 
+Why people return at all, where they drop off, and how a habit forms are in the brief on why people come back.
+
 ## The game layer is the small part.
 
 Points, badges and leaderboards are feedback, not what makes a game hold people. Margaret Robertson called the fashion "pointsification" in 2010. Amy Jo Kim, Kevin Werbach and Dan Hunter, and Sebastian Deterding all start from the person and the activity, and add mechanics last.

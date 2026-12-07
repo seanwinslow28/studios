@@ -19,6 +19,7 @@ A good brief:
 - `pricing-and-growth.md`: read when a job touches what to charge, who to charge, or how a product finds and keeps users.
 - `deciding-what-to-build.md`: Deciding what to build and when. Read when choosing between ideas, cutting scope or setting a roadmap.
 - `gamification-and-engagement.md`: Gamification and engagement. Read when a job proposes points, badges, streaks, leaderboards, progress bars or rewards, in a daily work tool or a once-off consumer journey.
+- `why-people-come-back.md`: Why people come back: actions, loops and habits. Read when a job asks why people would return: onboarding, retention dips, habits, or healthy use versus compulsion.
 - `leading-as-a-pm.md`: Leading as a product manager. Read when the job is about how a PM works with people: memos, influence, meetings, saying no, coaching.
 
 Each brief closes with "What a strong product leader would notice", just before its sources: five to seven things a master spots at once. The lead uses that section for the teaching part of every review page.
