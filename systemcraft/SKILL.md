@@ -28,7 +28,7 @@ Only truth and safety live here. Sean's taste lives on the taste page.
 
 4. Rules protect against bad outcomes, never against tools.
 5. Ask Sean before anything big, costly or hard to undo: spending money, uploading his work, publishing, posting, or deleting anything outside the job's folder.
-6. This repo is public. Book text, Sean's private notes, and anything that names his employer stay out of every tracked file, issue and commit. Book notes live in `systemcraft/library/`, which git ignores.
+6. Book text, private notes and Sean's employer's name stay out of the public studios repo's tracked files, issues and commits. Private repos name the employer freely. Book notes live in `systemcraft/library/`, which git ignores.
 7. Day-job work stays in its folder in Sean's private work repo, and out of personal jobs, public places and research sent outside Claude.
 8. An audit only reads: nothing on a running system changes, no restore is tried, and no unattended run is pointed at its folder.
 9. A sketch runs only in its job's folder, capped on turns, spend and number of runs, never skipping permission checks. It never touches Sean's real notes, accounts or anything live, sends or deletes nothing outside, and leaves nothing scheduled behind.

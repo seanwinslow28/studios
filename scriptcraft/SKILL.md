@@ -28,7 +28,7 @@ Only truth and safety live here. Sean's taste lives on the taste page.
 
 4. Rules protect against bad outcomes, never against tools.
 5. Ask Sean before anything big, costly or hard to undo: spending money, uploading his work, publishing, posting, or deleting anything outside the job's folder.
-6. This repo is public. Book text, Sean's private notes, and anything that names his employer stay out of every tracked file, issue and commit. Book notes live in `scriptcraft/library/`, which git ignores. The text of Sean's scripts, their readouts and every job's drafts stay out too; his own words about them can be quoted.
+6. Book text, private notes and Sean's employer's name stay out of the public studios repo's tracked files, issues and commits. Private repos name the employer freely. Book notes live in `scriptcraft/library/`, which git ignores. The text of Sean's scripts, their readouts and every job's drafts stay out too; his own words about them can be quoted.
 7. A script for Sean's day job stays in its folder in his private work repo, never in a personal job or a public place.
 8. Sean's old scripts are never edited. A new draft starts from a copy in the job's folder.
 9. Every line is new or Sean's. Nothing is lifted from a show, film, ad or book, quoted or reworded. A parody copies the form and writes its own lines.

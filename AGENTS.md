@@ -20,6 +20,6 @@ Sean owns all of it. A live session Sean drives counts as Sean. No overnight age
 
 ## Rules for this repo
 
-- **This repo is public.** Book notes stay in each studio's private `library/`, and text drawn from a book never lands in a tracked file or an issue. Never name Sean's employer or its products here.
+- **This repo is public.** Book notes stay in each studio's private `library/`, and text drawn from a book never lands in a tracked file or an issue. Never name Sean's employer or its products in this repo. That limit is about this repo's own files, issues and commits: a studio job saved in a private repo or folder names them freely.
 - **Run the checks before every push:** `bin/canary-check.sh` proves git would stage nothing private, and the kit's checks are listed in [`craftwork/README.md`](craftwork/README.md).
 - **Follow-up work goes on the brain's private tracker,** one issue per item on `seanwinslow28/SWCB`, labelled `needs-triage`. Never an issue on this public repo, and never with text drawn from a book.
