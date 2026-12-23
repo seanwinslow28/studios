@@ -13,9 +13,9 @@ A few words used below: a **skill** is a packaged set of instructions Claude loa
 | Kind of work | The pick | Cost | Have it? | Sean's answer |
 |---|---|---|---|---|
 | Quick research with sources | Claude's own web search plus the research skill; the overnight researcher for anything that can wait until morning. | Free | Yes | Yes. |
-| What people are saying right now | last30days, which reads the past month of Reddit, Hacker News, YouTube and more. | Free | Yes | Yes. |
+| What people are saying right now | last30days, which reads the past month of Reddit, Hacker News, YouTube and more. | Uses calls already in Sean's account | Yes | Yes. |
 | Research that changes a call | Two researchers on the same question: the lead in the session, and Codex with ChatGPT's live search as a second opinion. The lead checks every place they disagree. | Free, on the Claude and ChatGPT plans | Yes | Yes, after a blind test on November 12, 2026. |
-| Finding products worth making | last30days for real complaints, then the two researchers to check what's found. | Free | Yes | Yes. |
+| Finding products worth making | last30days for real complaints, then the two researchers to check what's found. | Uses calls already in Sean's account | Yes | Yes. |
 | Market size and competitors | The market-sizing skill on free sources: company filings, Google Trends, Similarweb's free view, app store lookups. | Free | Yes | Yes. |
 | The product methods | The installed product skills: interview scripts, assumption maps, opportunity trees, strategy and pricing, pre-mortems, test analysis. | Free | Yes | Yes. |
 | Recording and transcribing calls | Granola's free plan for calls Sean may record, with its training switch off; parakeet-mlx on the Mac for anything sensitive, which never leaves the machine. | Free | Granola yes; parakeet is one command to add | Yes. |

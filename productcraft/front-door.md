@@ -34,7 +34,7 @@ For when Sean arrives with no idea. The hunt looks for people who are already hu
 4. **The lead merges.** A pain that turns up in two or more kinds of place ranks above one found in a single place, however loud. Paying beats complaining, first-hand beats hearsay, and a group someone could reach beats one nobody can. Count people, not upvotes.
 5. **The hunt page.** A house review page with at most six pains, ranked, each with its evidence and the kinds of place it turned up in, and the lead's pick marked. Sean picks one, or two to brainstorm side by side. The brainstorm then runs on his pick, and the questions below follow.
 
-Free first: the hunters use free sources, and `last30days` stays within its free calls; say roughly how many a hunt used. The hunt only reads. It never posts, joins, signs up, applies or asks anyone anything. A place behind Sean's own sign-in, such as a group he belongs to, is read only with his yes for that place.
+Free first: the hunters use free sources, and `last30days` uses only the calls already in Sean's account; say the likely count before a run and roughly how many a hunt used. The hunt only reads. It never posts, joins, signs up, applies or asks anyone anything. A place behind Sean's own sign-in, such as a group he belongs to, is read only with his yes for that place.
 
 ## What the ask must pin down
 
