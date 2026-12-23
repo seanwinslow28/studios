@@ -34,7 +34,7 @@ Deliver it, with proof Sean can see: the real thing, rendered or run, plus any m
 
 ## Checkpoints
 
-Each step ends at a checkpoint where Sean decides one thing, on a house review page. Between checkpoints, keep going without asking. Dates are pace, not checkpoints.
+Each step ends at a checkpoint where Sean decides one thing, on a review page. Between checkpoints, keep going without asking. Dates are pace, not checkpoints.
 
 **Build each decision as it's made.** When Sean decides something, build it into the work itself that round. After each answer, list what it adds and build every item before the next review page. A choice that lives only in a review page's controls, a note or a plan isn't built: a day and night switch Sean chose once waited in the review controls until the finish found it missing from the site. So the checks before he sees any version always include one more: every decision he has made is in the work itself.
 

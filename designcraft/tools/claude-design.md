@@ -16,7 +16,7 @@ Where another tool wins:
 - **Designing in real code** wins for anything that scrolls, reveals or performs: scroll stories, smooth scrolling, 3D and shaders, anything Sean's love of scroll effects calls for. An artboard can only animate with plain CSS, and the canvas loads nothing from the web but Google Fonts and files the lead uploads. Code also wins whenever the page itself is the deliverable.
 - **The design-system row** keeps the truth. A Claude Design system is a copy made for the canvas; the repo's file of design values stays the source.
 - **Decks** go to reveal.js or HyperFrames for a spectacle, or Claude Slides for a clear deck fast. Anthropic's own tutorial says decks belong in Slides, not on artboards.
-- **The house Decide page** is where Sean rules. The canvas is the workbench; the Decide page, with its screenshots and a link to the canvas, is the vote.
+- **The review page** is where Sean rules. The canvas is the workbench; the review page, with its screenshots and a link to the canvas, is the vote.
 
 ## Setup and cost.
 

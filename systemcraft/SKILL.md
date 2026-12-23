@@ -80,7 +80,6 @@ Step 4 is the whole design drawn and priced, with a sketch run on the test reque
 | 2. What good looks like | `research`, with Codex as the second researcher; `claude-api` for model facts, prices and limits |
 | 3 to 5. Locks, rough, craft | `prompt-engineering` for what the model sees; `skill-system-mastery` when a part is a skill; `diagnosing-bugs` when an audit hunts a cause |
 | The fresh check | `pm-execution:pre-mortem` before a design goes to be built |
-| 6. Finish | `narrate` for the review page's listen clip |
 
 What this studio keeps:
 
@@ -91,7 +90,7 @@ What this studio keeps:
 
 ## Writing for Sean
 
-Everything Sean reads opens in plain English: what happened, then what he needs to decide. No codes, file paths or internal names up top; those go under a "More details" fold at the bottom. Name a past decision by what was decided. Anything he rules on is a house review page that opens with "The simple version" (`craftwork/guides/review-pages.md`). When the plain-writing check flags something, rewrite it plainly.
+Everything Sean reads opens in plain English: what happened, then what he needs to decide. No codes, file paths or internal names up top; those go under a "More details" fold at the bottom. Name a past decision by what was decided. Anything he rules on is a review page made with the page maker, with the question first (`craftwork/guides/review-pages.md`). When the plain-writing check flags something, rewrite it plainly.
 
 ## When a job is done
 
