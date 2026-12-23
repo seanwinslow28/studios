@@ -16,7 +16,7 @@ Nothing to buy. Each place is read one of three ways, and which one works was ch
 
 - **A plain read** from the Mac (a fetch or a short script): the Apple App Store's review feed, Google Play's app pages, the Shopify app store's review pages, the Stack Exchange question search, the US Federal Register's search, Hacker News search, the Reddit archive `last30days` falls back on, the Etsy community forums, the BiggerPockets forums, forums built on Discourse (many software tools run one), and Wellfound's job listings.
 - **Sean's Chrome,** through the browser extension, for sites that refuse plain reads: G2's software reviews and Upwork's job search both read cleanly there. Capterra, Trustpilot, Fiverr, Indie Hackers, Quora, Medium and Indeed refuse plain reads and haven't been tried in Chrome yet; try them there and note what works.
-- **`last30days`** for Reddit, X, YouTube, TikTok and Hacker News together. Its own guide (`last30days.md`) covers setup, wording and its free-call limit.
+- **`last30days`** for Reddit, X, YouTube, TikTok and Hacker News together. Its own guide (`last30days.md`) covers setup, wording and the limit on paid calls.
 
 Reddit's own site refuses reads from here, so Reddit comes through `last30days` and its archive, never directly.
 
