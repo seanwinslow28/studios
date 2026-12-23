@@ -66,7 +66,7 @@ Step 4 is then every section present, with evidence gaps marked as gaps, never f
 - Every decision Sean has made is in the work itself.
 - The fresh check: a helper who didn't make it reads it cold, checks every fact and number, and makes the case for the opposite call where a real one exists. It's never told it must find something; "nothing wrong" is a fine answer.
 
-**Teach as you work.** Every review page has one short section, "What a strong product leader would notice here": three to five plain lines drawn from the closing section of the same name in the area's brief. It's always read out in the page's narration.
+**Teach as you work.** Every review page has one short fold, "What a strong product leader would notice here": three to five plain lines drawn from the closing section of the same name in the area's brief.
 
 **Skills to load at each step:**
 
@@ -77,7 +77,6 @@ Step 4 is then every section present, with evidence gaps marked as gaps, never f
 | 3. Lock in order | `identify-assumptions-new` (or `-existing` for a product already live), then `prioritize-assumptions`; `brainstorm-experiments-new` for the test |
 | 4 and 5. Rough, craft, fixes | `interview-script` then `summarize-interview`; `value-proposition`, `pricing-strategy` or `beachhead-segment` when the job reaches them; `ab-test-analysis` or `cohort-analysis` for results |
 | The fresh check | `strategy-red-team` on a plan or strategy; `pre-mortem` shortly before something ships |
-| 6. Finish | `narrate` for the review page's listen clip |
 
 Two have a known fault: cut the "magic wand" questions `interview-script` adds, which ask people to imagine rather than remember, and take sample sizes from the numbers guide, since `ab-test-analysis` suggests about half what a test needs.
 
@@ -90,7 +89,7 @@ What this studio keeps:
 
 ## Writing for Sean
 
-Everything Sean reads opens in plain English: what happened, then what he needs to decide. No codes, file paths or internal names up top; those go under a "More details" fold at the bottom. Name a past decision by what was decided. Anything he rules on is a house review page that opens with "The simple version" (`craftwork/guides/review-pages.md`). When the plain-writing check flags something, rewrite it plainly.
+Everything Sean reads opens in plain English: what happened, then what he needs to decide. No codes, file paths or internal names up top; those go under a "More details" fold at the bottom. Name a past decision by what was decided. Anything he rules on is a review page made with the page maker, with the question first (`craftwork/guides/review-pages.md`). When the plain-writing check flags something, rewrite it plainly.
 
 ## When a job is done
 

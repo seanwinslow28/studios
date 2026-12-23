@@ -8,7 +8,7 @@ Mermaid turns a few lines of plain text into a diagram: a flow, a timeline, a tw
 - **Claude Docs: writing Claude and Sean edit together.** A plan, a memo, a spec, meeting notes. Sean can comment on a paragraph and Claude answers in the thread. Its own diagrams are drawn so each label can be edited and each part commented on by name.
 - **Google Docs: writing that travels.** Anything Sean will pass to other people, edit on his phone, or keep beside his other Google files.
 
-Where something else beats them: anything Sean rules on goes on a house review page (the studio's review-pages guide), not a doc. Anything to click through, like a prototype, is a Claude artifact (`claude-artifacts.md`). A chart of real numbers is a chart, not a Mermaid diagram (see `sheets-and-python.md`).
+Where something else beats them: anything Sean rules on goes on a review page (the studio's review-pages guide), not a doc. Anything to click through, like a prototype, is a Claude artifact (`claude-artifacts.md`). A chart of real numbers is a chart, not a Mermaid diagram (see `sheets-and-python.md`).
 
 ## Setup.
 
@@ -93,5 +93,5 @@ Five boxes, one direction, every step a thing that can be counted. Beside each b
 - Diagram types: https://mermaid.js.org/intro/
 - GitHub renders Mermaid in issues, discussions, pull requests, wikis and markdown files: https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams
 - Claude Docs' diagram and Mermaid handling: the Claude Docs connector's own diagram guide, read November 12, 2026.
-- House review pages: `craftwork/guides/review-pages.md`.
+- Review pages: `craftwork/guides/review-pages.md`.
 - Connectors working, per `productcraft/tools/choices.md`: Google Drive, Claude Docs.

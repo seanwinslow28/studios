@@ -26,7 +26,7 @@ Start with the tool list, which has the picks, the prices, the privacy notes and
 - **Spectacle on the web:** the Three.js, GSAP and Lenis guide. 3D, shaders, and motion tied to scroll.
 - **Presentations, in Sean's order:** the Reveal guide and the HyperFrames slideshow guide for a spectacle, and the Claude Slides guide for a clear deck made fast.
 - **Checking before Sean sees it:** the checking-a-design guide. Three checks, what each catches, and what all three miss.
-- **Showing options side by side:** the Decide page guide.
+- **Showing options side by side:** the guide to showing Sean options.
 
 Pictures and illustration are borrowed from Motioncraft, and their guides stay where they live.
 

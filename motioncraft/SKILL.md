@@ -82,7 +82,7 @@ What this studio keeps:
 
 ## Writing for Sean
 
-Everything Sean reads opens in plain English: what happened, then what he needs to decide. No codes, file paths or internal names up top; those go under a "More details" fold at the bottom. Name a past decision by what was decided. Anything he rules on is a house review page that opens with "The simple version" (`craftwork/guides/review-pages.md`). The plain-writing check runs on its own before you post; when it flags something, rewrite it plainly.
+Everything Sean reads opens in plain English: what happened, then what he needs to decide. No codes, file paths or internal names up top; those go under a "More details" fold at the bottom. Name a past decision by what was decided. Anything he rules on is a review page made with the page maker, with the question first (`craftwork/guides/review-pages.md`). The plain-writing check runs on its own before you post; when it flags something, rewrite it plainly.
 
 ## When a job is done
 

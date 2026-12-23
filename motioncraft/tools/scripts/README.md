@@ -41,7 +41,8 @@ Once per job: `python3 -m venv .venv && .venv/bin/pip install -r motioncraft/too
 ## The job folder.
 
 - `new_production.py` makes a lean job folder: the media folders, a .gitignore that keeps media out of git, and the venv requirements. For the start of a job.
-- `build_review.py` builds an HTML review page from a content file, and refuses missing media or any line without ending punctuation. For showing Sean a cut.
+
+To show Sean a cut, make a review page with the brain's page maker (`craftwork/guides/review-pages.md`).
 
 ## Tests.
 

@@ -16,7 +16,7 @@ Tools are scouted, not inherited. When a better tool turns up, tell Sean what it
 
 Start with the tool list, which has the picks, the prices, the privacy notes and Sean's answers. Then one guide for each kind of work:
 
-- **Showing Sean a design:** the design pictures guide. One design per picture on a house review page, with the weaker version underneath.
+- **Showing Sean a design:** the design pictures guide. One design per picture on a review page, beside its weaker version.
 - **Drawing a bigger system:** the D2 guide. It opens with the same system drawn in D2 and in Mermaid, side by side.
 - **A cheap working sketch:** the Claude Code sketches guide. A skill, helpers and hooks, run with nobody at the keyboard, with a cap on spending.
 - **Seeing what a run did:** the transcripts and Phoenix guide. Reading a saved run whole, and what to use when there are too many to read.

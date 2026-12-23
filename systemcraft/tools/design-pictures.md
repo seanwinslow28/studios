@@ -1,6 +1,6 @@
 # Design pictures
 
-Sean can't judge a system design by eye, and a page of prose about one is hard to rule on. So Systemcraft shows him a design as a simple drawn picture on a house review page, the page every checkpoint uses. The plain steps sit beside the picture, and a weaker version of the same design sits next to it for comparison. Read this before showing Sean any design.
+Sean can't judge a system design by eye, and a page of prose about one is hard to rule on. So Systemcraft shows him a design as a simple drawn picture on a review page, the page every checkpoint uses. A weaker version of the same design sits beside it for comparison, and the plain steps sit underneath. Read this before showing Sean any design.
 
 ## What it's best at
 
@@ -17,37 +17,27 @@ Where another tool beats it:
 
 Nothing to install or pay for. The pieces live in Sean's private brain repo:
 
-- **The page template and its packer,** which turns one content file and its pictures into a single page file.
-- **The screenshot checker,** which photographs a page at desk and phone size, by day and by night. It needs Node 22 or newer and Google Chrome; both are here.
+- **The page maker,** which turns one content file and its pictures into a single page file, and photographs it at desk and phone size, by day and by night.
 - **The drawing script** behind the shelf page's pictures. It sits in that page's own folder, not with the shared tools.
 
-The commands that prove it works, using any page name already in that folder's `docs/`:
+The commands that prove it works, using one of its own examples:
 
 ```bash
-cd ~/Code-Brain/SWCB/docs/prototypes/house-look
-python3 build_page.py <name> --out /tmp/house-test.html
-node tools/shoot.mjs /tmp/house-test.html /tmp/house-test-shots
+cd ~/Code-Brain/SWCB/tools/page-maker
+python3 make.py examples/explain.json --out /tmp/page-test.html
+uv run look.py /tmp/page-test.html
 ```
 
-The first prints the new file's path and size. The second prints "4 screenshots", and fails on a page error or sideways scroll. If `tools/` is missing, the brain's folder is on an older branch. Tell Sean; don't switch it.
+The first prints the new file's path and size. The second says where its photos are and lists anything wrong. If the folder is missing, the brain on this machine is on an older copy. Tell Sean; don't switch it.
 
 ## How a page gets built
 
-A page is one folder: a content file (`decide.json`), the picture files, and the text file the pictures were drawn from.
+A page is one JSON file beside its pictures and the text file they were drawn from, all in the job's folder. The page maker's `README.md` says which kind to use and what each part takes.
 
-- **The words** go in the content file, as the review-pages guide lists them. The page adds "I can't tell" by itself.
-- **The pictures** go in its `show` list: a picture file, a short tag, a one-line caption, and a description in words for anyone who can't see it.
-- **The plain steps** go in `cards`.
+- **The design and its weaker version** are the two answers on a `choose` page, each with its picture, a short name, and a description in words for anyone who can't see it. Your pick is marked, with the case against it.
+- **The plain steps** go in a section of their own underneath, as points numbered like the boxes. A section takes up to six points, so a longer list is two sections, or a fold, which takes twelve. A section shows one thing, so pictures and points can't share one.
 
-The packer reads only a folder that sits beside it. A studio-wide page such as the shelf is saved there. A job's page keeps its folder with the job and borrows a link for the build, as other studios' jobs do:
-
-```bash
-ln -s <job folder>/pages/<name> docs/<name>
-python3 build_page.py <name> --narrate --out <job folder>/review-<name>.html
-rm docs/<name>
-```
-
-`--narrate` adds the Listen clip. The link sits inside the brain for one command; never save it there. Then run the plain-writing check and the screenshot checker on the packed page, and look at the shots.
+Make the page, run `look.py` on it, and look at every photo.
 
 ## Getting the best out of it
 
@@ -90,26 +80,23 @@ Colour alone fails for anyone who can't tell red from green, so by hand each kin
 **The script.** The shelf page's pictures came from a short text file: for each picture, a title and a list of boxes, each with a label, a kind and an optional small line. The script stacks them in one column with arrows between, and can set boxes side by side for work done in parallel.
 
 ```bash
-python3 docs/systemcraft-shelf/draw.py pictures.json <page folder>
+python3 ~/Code-Brain/SWCB/docs/prototypes/house-look/docs/systemcraft-shelf/draw.py pictures.json <page folder>
 ```
 
 It can't draw a wall, an outside source or a label on an arrow, and a file looks the same as a fixed step. Until it grows those, what passes along an arrow goes in the next box's small line.
 
 **By hand.** When the design needs a wall or labelled arrows, write the picture by hand as SVG, a picture written as text, in the script's colours.
 
-**Sizes.** The page squeezes each picture to fit. Measured on a test page:
+**Sizes.** The page fits each picture to its space. Measured on a test page, with drawings 420 wide:
 
-- The script draws 420 wide. A phone shows that 291 wide, so type lands at about 70% of its drawn size: labels near 13 pixels, small lines near 11. Keep anything that must be read in the label. By hand, draw labels at 20 or more.
-- Two pictures side by side on a desk show at drawn size. Three across shrink to 65%. One picture alone doubles, and runs about two screens tall.
+- As the two answers, each shows 550 wide on a desk, side by side with the boxes lined up. On a phone each is 321 wide, one above the other, so type lands at about three quarters of its drawn size. Keep anything that must be read in the label. By hand, draw labels at 20 or more.
+- As two pictures in a section further down, they stay side by side on a phone at 162 wide each, too small to read until he taps one.
 
-So a design Sean rules on is two pictures: the design, and the weaker version. On a desk they sit side by side with the boxes lined up. On a phone the weaker one falls underneath.
+So a design Sean rules on is two answers: the design, and the weaker version.
 
 **Day and night.** A picture is a sealed image. It can't follow the page's Day and Night button or borrow its font, so it carries its own paper background. On the night page it shows as a cream card, still readable. Never draw on a see-through background.
 
-**Check the picture, not its source.** The script guesses how wide words are, so a long label can spill out of its box, and only the finished picture shows it. Two traps:
-
-- The checker doesn't scroll. Pictures far down the long shelf page hadn't loaded when it was shot, so its shots show no pictures. On a long page, open it and scroll as well.
-- The plain-writing check can't read words inside a packed picture. Run it on the pictures' text file too.
+**Check the picture, not its source.** The script guesses how wide words are, so a long label can spill out of its box, and only the finished picture shows it. The plain-writing check can't read words inside a packed picture either, so run it on the pictures' text file too.
 
 ## Where it goes wrong
 
@@ -117,12 +104,12 @@ So a design Sean rules on is two pictures: the design, and the weaker version. O
 - **Decoration.** Draw only when the shape says something words don't: an order, a wall, where the person stands.
 - **A guess that looks settled.** A clean box around a number nobody measured. Mark it or leave it out.
 - **Teaching and asking at once.** A page that explains what an agent is and also asks for a ruling gets a tired answer.
-- **Codes creeping in.** A file name as a box label, a job's code in the title. Those go under the page's "More details".
+- **Codes creeping in.** A file name as a box label, a job's code in the title. Those go in a fold.
 - **A weaker version nobody would build.** Draw the one a sensible person would choose to save time.
 
 ## Safety
 
-- **Everything here runs on the Mac** and uploads nothing. An opened page asks Google for its two fonts and sends nothing about the design.
+- **Everything here runs on the Mac** and uploads nothing. The page carries its own font, so opening it contacts no other site.
 - **A page may be published only as a private page.** A packed page can go up as a Claude artifact, which is private until shared. Ask Sean before sharing it with anyone.
 - **This repo is public.** Pictures and pages about Sean's own systems never go in it. They stay in the job's folder or the private brain, and day-job material stays in his private work repo.
 
@@ -130,6 +117,7 @@ So a design Sean rules on is two pictures: the design, and the weaker version. O
 
 Checked November 16, 2026, on this MacBook, with Python 3.14.8, Node 22.22.2 and Chrome 157.
 
+- **Built with the brain's first page template,** which the page maker replaced in December 2026. The sizes under "Measured" below are from it; the ones under "Sizes" above are from the page maker, December 23, 2026.
 - **Read:** `craftwork/guides/review-pages.md`. In the brain: `docs/pages/DESIGN.md`, and under `docs/prototypes/house-look/`: `build_page.py`, `decide.html`, `tools/`, and `docs/systemcraft-shelf/` (`draw.py`, its text file, twelve pictures).
 - **The shelf page:** built November 15, 2026; Sean answered it the next day. Twelve pictures, three across on a desk.
 - **Ran:** the real packer on an existing page, with `--out` to a scratch folder. The drawing script on a made-up receipt sorter. A scratch copy of the packer built three test pages: script and hand-drawn pictures together, one picture alone, and a design-and-weaker pair with step cards. The checker took 4 shots with no errors; all four were looked at.

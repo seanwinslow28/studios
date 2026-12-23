@@ -54,7 +54,7 @@ Step 1 follows `craftwork/guides/front-door.md` and `designcraft/front-door.md`;
 2. **The look.** Type, colour, space and the one move that's its own, judged on the job's hero screen, rendered, as options that differ in kind. Never on a mood board. From here the look lives in one file of named values.
 3. **How it moves and answers.** What each tap, hover and scroll sets off, how fast, and what someone who asked for less motion gets.
 
-**Sean judges by eye.** Everything he reviews is the real thing, rendered, at the size it'll be seen, with the options to compare: the Claude Design canvas while he's reacting, a Decide page for a ruling, the picker when the difference is in the motion (`designcraft/tools/decide-page.md`).
+**Sean judges by eye.** Everything he reviews is the real thing, rendered, at the size it'll be seen, with the options to compare: the Claude Design canvas while he's reacting, a review page for a ruling, the picker when the difference is in the motion (`designcraft/tools/decide-page.md`).
 
 **Before Sean sees any version,** run these and say on the review page how each was checked (`designcraft/tools/checking-a-design.md`).
 
@@ -81,7 +81,7 @@ What this studio keeps: Sean's taste in his words, `designcraft/taste.md` (read 
 
 ## Writing for Sean
 
-Everything Sean reads opens in plain English: what happened, then what he needs to decide. No codes, file paths or internal names up top; those go under a "More details" fold at the bottom. Name a past decision by what was decided. Anything he rules on is a house review page that opens with "The simple version" (`craftwork/guides/review-pages.md`). The plain-writing check runs on its own before you post; when it flags something, rewrite it plainly.
+Everything Sean reads opens in plain English: what happened, then what he needs to decide. No codes, file paths or internal names up top; those go under a "More details" fold at the bottom. Name a past decision by what was decided. Anything he rules on is a review page made with the page maker, with the question first (`craftwork/guides/review-pages.md`). The plain-writing check runs on its own before you post; when it flags something, rewrite it plainly.
 
 ## When a job is done
 

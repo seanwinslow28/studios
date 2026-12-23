@@ -42,7 +42,7 @@ Where another set beats Lucide:
 
 **The tap area is not the icon.** An icon button can be 20 pixels drawn and still needs a target about 44 pixels square on a phone.
 
-**One ink, told apart by shape.** Icons take the text colour (`currentColor`) and differ by shape, not by a rainbow of fills. The house pages already work this way: one drafting ink, and an icon earns a colour only when its meaning does.
+**One ink, told apart by shape.** Icons take the text colour (`currentColor`) and differ by shape, not by a rainbow of fills. The page maker's icons already work this way: they take the text colour, and an icon earns a colour only when its meaning does.
 
 **An icon with a word beats an icon alone,** unless the shape is truly universal (search, close, play). A row of mystery icons is the commonest icon failure.
 
@@ -90,6 +90,6 @@ Borrowed from Motioncraft, not repeated here. For pictures, read Motioncraft's H
 - **Versions:** `lucide` and `lucide-static` 1.74.0 (ISC), `lucide-react` 1.74.0, `@iconify/utils` 3.1.7 (MIT), `@iconify-json/ph` 1.2.2 (Phosphor, MIT, 9,072 icons), `@iconify-json/tabler` 1.2.46 (MIT, 6,545), `@iconify-json/fa6-solid` 1.2.4 (CC BY 4.0, 1,402). Lucide's package exports 2,397 names, some of them aliases; Iconify lists Lucide at 2,089 icons.
 - **Lucide's rules** from its icon design guide (lucide.dev/contribute/icon-design-guide) and its stroke page, read November 17, 2026. The deprecation of `absoluteStrokeWidth` in favour of `nonScalingStroke`, and the provider, are from `lucide-react`'s own type file.
 - **Licence counts** from Iconify's public list of sets (api.iconify.design/collections), read November 17, 2026: 280 sets, about 555,000 icons. "Licence is per icon set, not per icon" is from Iconify's icon-set basics page.
-- **The skills' icon advice** read from their files: Impeccable bans glyphs and emoji as icons; minimalist-ui bans Lucide as a generic thin-line set and prefers Phosphor's bold or filled weights, or Radix icons; high-end-visual-design bans Lucide's default weight as too thick. So the two pull in opposite directions. The house page (SWCB's page design rules) uses one drafting ink and a single icon library.
+- **The skills' icon advice** read from their files: Impeccable bans glyphs and emoji as icons; minimalist-ui bans Lucide as a generic thin-line set and prefers Phosphor's bold or filled weights, or Radix icons; high-end-visual-design bans Lucide's default weight as too thick. So the two pull in opposite directions. The page maker uses Lucide's line icons, all in the text colour.
 - **Phosphor's six weights** (thin, light, regular, bold, fill, duotone) counted from its Iconify package. The 44-pixel tap target is from Impeccable's guidance on adapting to touch screens.
 - **Not tested:** Material Symbols, the `lucide` package's placeholder swap, and InspoAI's icon search (out of calls).

@@ -17,7 +17,7 @@ The short version: nothing needs buying. Systemcraft makes designs and cheap pro
 
 | Kind of work | The pick | Cost | Have it? | Sean's answer |
 |---|---|---|---|---|
-| Showing Sean a design | A house review page with simple drawn pictures: one design per picture, the weaker version underneath. The shelf page was made this way. | Free | Yes | Yes |
+| Showing Sean a design | A review page with simple drawn pictures: one design per picture, beside its weaker version. The shelf page was made this way. | Free | Yes | Yes |
 | Drawing a bigger system | D2, a free tool that turns a short text file into a diagram. Good at boxes inside boxes (an agent, its tools, its folders) and at step-by-step boards. | Free | Yes: installed November 16, 2026 | Yes |
 | A cheap working sketch | Claude Code's own parts: a skill, helpers and hooks, run without anyone at the keyboard. A run can report what it cost and be given a spending cap. | On the Claude plan | Yes | Yes |
 | Seeing what a run did | Claude Code's own saved transcripts, read whole. When there are too many runs to read one by one, Arize Phoenix, a free viewer that runs on the Mac and keeps every recorded run there. | Free | Transcripts yes; Phoenix is one command, when first needed | Yes |

@@ -11,12 +11,12 @@ Every studio works the same way. One lead owns each job from the front door to t
 | `template/` | What each studio copies: the lead's instructions (`SKILL.md`), the taste page, the studio's front-door page, and the folders for expertise briefs, tool mastery guides and the shelf of good work. Book notes go in a private `library/` folder that git ignores. |
 | `guides/job.md` | The six steps every job runs, helpers, the fresh check, and the two records a job keeps. |
 | `guides/front-door.md` | The shared front-door method: one question at a time, the brainstorm, showing options, and what a clear ask holds. |
-| `guides/review-pages.md` | The house review page every checkpoint uses, and the end-of-job scorecard. |
+| `guides/review-pages.md` | The review page every checkpoint uses, and the end-of-job scorecard. |
 | `guides/build-a-studio.md` | The recipe for building or rebuilding a studio, and how it stays small. |
 | `new_studio.py` | Builds an empty studio from the template and links it in as a skill. |
 | `checks/` | The size check, the old-terms scan, the two checks git runs before every commit, and their tests. The public-safety check sits in `bin/`. |
 
-Two shared tools live in the brain, so there's one copy of each: the plain-writing check (`~/Code-Brain/SWCB/tools/plain-check/`), which this repo's Claude settings run before anything is posted, and the house page template and its tools (`~/Code-Brain/SWCB/docs/prototypes/house-look/`).
+Two shared tools live in the brain, so there's one copy of each: the plain-writing check (`~/Code-Brain/SWCB/tools/plain-check/`), which this repo's Claude settings run before anything is posted, and the page maker (`~/Code-Brain/SWCB/tools/page-maker/`), which makes every page Sean reads or rules on.
 
 ## Build a studio
 
