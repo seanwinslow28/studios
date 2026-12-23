@@ -41,6 +41,7 @@ What the test says: for a showpiece site, Awwwards finds the candidates. Mobbin 
 - **Sort by score only after details are in.** Sorting by jury score works only for sites whose details were fetched earlier. Fetch details for a short list, up to ten in one call, then compare.
 - **On Mobbin, describe one thing.** One section, one screen or one flow per search, with the kind of product named: "studio site project list", not "modern clean portfolio with grid and hover". Style words narrow nothing, and every extra detail cuts results.
 - **Pick the right Mobbin door.** Sections for websites, screens for app and product interfaces, flows for anything with steps.
+- **Look for page parts on Mobbin, not Awwwards.** Page parts are pieces such as buttons, menus and galleries. Awwwards asks automated tools to stay out of that part of its site, so its connection holds only a small, unsorted set, and a search there finds a handful or nothing.
 - **Ask for few.** Every Mobbin result carries a picture, so four to six per search keeps the session lean.
 
 ## Vetting what comes back
